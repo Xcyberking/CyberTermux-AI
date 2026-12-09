@@ -37,4 +37,8 @@ The MCP Streamable HTTP server listens on `127.0.0.1:8765/mcp`.
 - No arbitrary shell execution, root access, or Android settings control.
 - Never put passwords, tokens, private keys, or personal documents in the workspace.
 
+## ChatGPT availability note
+
+The current ChatGPT Help Center documents custom MCP server connections for Business and Enterprise/Edu workspaces on ChatGPT web, and says custom MCP connections are not available on mobile. This account is using the ChatGPT Free plan in the Android app, so the direct same-chat connection is not currently available here. Do not mistake a running local MCP server for a connected ChatGPT app. We can still build and test the Termux agent locally; direct ChatGPT use will require a supported ChatGPT workspace/client or a separate API-based client.
+
 ChatGPT integration and authenticated remote access are a later phase. A local server by itself does not give this ChatGPT conversation access to Termux.
